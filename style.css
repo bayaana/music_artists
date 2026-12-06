@@ -106,12 +106,17 @@ header {
         margin: 0;
     }
 
-    img {
-        width: 7vw;
+    .artist-image {
+        width: 100px;
+        margin: 0 auto;
 
         @media (max-width: 700px) {
-            width: 30vw;
+            width: 40%;
         }
+    }
+
+    img {
+        width: 100%;
     }
 }
 
