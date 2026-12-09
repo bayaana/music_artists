@@ -177,6 +177,9 @@
   }
 }
 @layer utilities {
+  .mx-auto {
+    margin-inline: auto;
+  }
   .mr-auto {
     margin-right: auto;
   }
@@ -198,8 +201,17 @@
   .h-6 {
     height: calc(var(--spacing) * 6);
   }
+  .h-auto {
+    height: auto;
+  }
+  .h-full {
+    height: 100%;
+  }
   .w-6 {
     width: calc(var(--spacing) * 6);
+  }
+  .w-\[90\%\] {
+    width: 90%;
   }
   .w-full {
     width: 100%;
@@ -357,6 +369,9 @@
     .md\:hidden {
       display: none;
     }
+    .md\:h-full {
+      height: 100%;
+    }
     .md\:w-auto {
       width: auto;
     }
@@ -408,6 +423,9 @@
     }
     .lg\:hidden {
       display: none;
+    }
+    .lg\:h-\[240px\] {
+      height: 240px;
     }
     .lg\:w-auto {
       width: auto;
