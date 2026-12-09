@@ -11,54 +11,38 @@
 <body>
 
     <header>
-        <nav class="flex flex-wrap items-center justify-between px-4 py-3 gap-y-3">
-            <!-- Логотип -->
-            <a class="text-xl font-semibold text-gray-800 hover:text-gray-600" href="#">
-                ♪ Музыка в лицах ♫
-            </a>
+        <nav class="flex flex-wrap items-center justify-between px-4 py-3 gap-y-2">
+            <a class=" text-xl font-semibold text-gray-800 hover:text-gray-600" href="#" >♪ Музыка в лицах ♫</a>
 
-            <!-- Переключатель мобильного меню -->
             <input type="checkbox" id="menu-toggle" class="hidden peer">
 
-            <!-- Кнопка гамбургера -->
-            <label for="menu-toggle"
-                class="md:hidden block cursor-pointer p-2 text-gray-600 hover:text-gray-900 border border-gray-300 rounded">
+            <label for="menu-toggle" class="md:hidden cursor-pointer p-2 text-gray-600 hover:text-gray-900 border border-gray-300 rounded">
                 <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                 </svg>
             </label>
 
-            <!-- Меню -->
-            <div class="hidden peer-checked:block md:flex md:items-center md:justify-between w-full md:w-auto">
-                <ul class="flex flex-col space-y-2 mb-4 md:flex-row md:space-x-2 md:space-y-0 md:ml-6 md:mb-0">
-                    <li>
-                        <a class="block bg-blue-400 text-white rounded-lg px-2.5 py-1.5" href="index.html">Главная</a>
-                    </li>
-                    <li>
-                        <a class="block px-2.5 py-1.5" href="table.html">Список исполнителей</a>
-                    </li>
-                    <li>
-                        <a class="block px-2.5 py-1.5" href="#">Об исполнителе</a>
-                    </li>
-                    <li>
-                        <a class="block px-2.5 py-1.5" href="#">О сайте</a>
-                    </li>
-                </ul>
+            <div class="hidden peer-checked:flex md:flex md:flex-row md:w-auto flex-col w-full gap-2">
+                <a class="bg-blue-400 text-white px-2.5 py-1.5 rounded-lg" href="index.html">Главная</a>
+                <a class="px-2.5 py-1.5" href="table.html">Список исполнителей</a>
+                <a class="px-2.5 py-1.5" href="#">Об исполнителе</a>
+                <a class="px-2.5 py-1.5" href="#">О сайте</a>
             </div>
+
         </nav>
     </header>
 
-    <div class="gallery">
-        <div class="img1">
+    <div class="grid grid-cols-1 md:grid-cols-2 md:grid-rows-2 lg:grid-cols-3 lg:grid-rows-2 gap-1">
+        <div class="lg:row-span-2">
             <img src="images/purple.jpg" alt="purple">
         </div>
-        <div class="img2">
+        <div class="lg:row-span-2">
             <img src="images/pink.jpg" alt="pink">
         </div>
-        <div class="img3">
+        <div class="">
             <img src="images/yellow.jpg" alt="yellow">
         </div>
-        <div class="img4">
+        <div class="">
             <img src="images/green.jpg" alt="green">
         </div>
     </div>
