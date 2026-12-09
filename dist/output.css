@@ -378,6 +378,9 @@
     .md\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+    .md\:grid-cols-7 {
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
     .md\:grid-rows-2 {
       grid-template-rows: repeat(2, minmax(0, 1fr));
     }
@@ -427,17 +430,29 @@
     .lg\:h-\[240px\] {
       height: 240px;
     }
+    .lg\:w-\[80\%\] {
+      width: 80%;
+    }
     .lg\:w-auto {
       width: auto;
     }
     .lg\:grid-cols-1 {
       grid-template-columns: repeat(1, minmax(0, 1fr));
     }
+    .lg\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
     .lg\:grid-cols-3 {
       grid-template-columns: repeat(3, minmax(0, 1fr));
     }
+    .lg\:grid-cols-7 {
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
     .lg\:grid-rows-2 {
       grid-template-rows: repeat(2, minmax(0, 1fr));
+    }
+    .lg\:grid-rows-7 {
+      grid-template-rows: repeat(7, minmax(0, 1fr));
     }
     .lg\:flex-row {
       flex-direction: row;
