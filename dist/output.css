@@ -199,6 +199,9 @@
   .w-6 {
     width: calc(var(--spacing) * 6);
   }
+  .w-\[40\%\] {
+    width: 40%;
+  }
   .w-\[90\%\] {
     width: 90%;
   }
@@ -335,6 +338,18 @@
     .md\:hidden {
       display: none;
     }
+    .md\:w-\[30\%\] {
+      width: 30%;
+    }
+    .md\:w-\[50\%\] {
+      width: 50%;
+    }
+    .md\:w-\[100px\] {
+      width: 100px;
+    }
+    .md\:w-\[120px\] {
+      width: 120px;
+    }
     .md\:w-auto {
       width: auto;
     }
@@ -384,6 +399,9 @@
     }
     .lg\:w-\[80\%\] {
       width: 80%;
+    }
+    .lg\:w-\[100px\] {
+      width: 100px;
     }
     .lg\:grid-cols-3 {
       grid-template-columns: repeat(3, minmax(0, 1fr));
